@@ -10,7 +10,7 @@
 
 ### Achievements
 
-#### National Level Achievements
+#### National Level
 * 🥈 **Silver Medal (with Mention)** – Romanian National Olympiad in Informatics (ONI)
 * 🥉 **2× Bronze Medal** – Romanian National Olympiad in Informatics (ONI)
 * **National Participant** – Romanian National Olympiad in Informatics (ONI)
@@ -18,7 +18,7 @@
 * 🥉 **Bronze Medal** – Romanian National Olympiad in Artificial Intelligence (ROAI)
 * 🥇 **2x Gold Medal (2nd Place)** – "Sever Aurel Groze" National Contest
 
-#### County Level Achievements
+#### County Level
 * **4× 1st Place** – Romanian Olympiad in Informatics (OJI) County Phase
 * **2nd Place** – Romanian Olympiad in Informatics (OJI) County Phase
 * **2nd Place** - National Applied Informatics Olympiad (AcadNet) - Software Interoperability (Debugging) County Phase
