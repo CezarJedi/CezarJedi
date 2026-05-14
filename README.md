@@ -21,7 +21,7 @@
 #### County Level
 * **4× 1st Place** – Romanian Olympiad in Informatics (OJI) County Phase
 * **2nd Place** – Romanian Olympiad in Informatics (OJI) County Phase
-* **2nd Place** - National Applied Informatics Olympiad (AcadNet) - Software Interoperability (Debugging) County Phase
+* **1st Place** - National Applied Informatics Olympiad (AcadNet) - Software Interoperability (Debugging) County Phase
 * **1st Place** – Romanian Olympiad in Artificial Intelligence (ROAI) County Phase
 * **3rd Place** – Romanian Olympiad in AI (ONIA) County Phase
 * **Mention** – Romanian Mathematics Olympiad (OJM) County Phase
